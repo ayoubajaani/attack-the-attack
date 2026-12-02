@@ -3,66 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BriXuno — Privacy Policy</title>
+<title>ATTACK THE ATTACK α — 1v1 Space Shooter for Android (offline Bluetooth duels)</title>
+<meta name="description" content="ATTACK THE ATTACK α is a free 1v1 space shooter for Android: best-of-7 spaceship duels, mystery power-ups, ranked play and offline local multiplayer over Bluetooth or Wi-Fi.">
+<meta name="keywords" content="space shooter, 1v1, PvP, spaceship game, offline multiplayer, bluetooth game, local multiplayer, android game, لعبة فضاء, لعبة بلوتوث, jeu de tir spatial">
+<link rel="canonical" href="https://ayoubajaani.github.io/attack-the-attack/">
+<link rel="alternate" hreflang="en" href="https://ayoubajaani.github.io/attack-the-attack/">
+<link rel="alternate" hreflang="ar" href="https://ayoubajaani.github.io/attack-the-attack/#ar">
+<link rel="alternate" hreflang="fr" href="https://ayoubajaani.github.io/attack-the-attack/#fr">
+<link rel="icon" href="icon.png">
+<meta name="theme-color" content="#06122a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ATTACK THE ATTACK α — 1v1 Space Shooter">
+<meta property="og:description" content="Best-of-7 spaceship duels, power-ups, ranked play and offline Bluetooth duels with a friend. Free on Google Play.">
+<meta property="og:image" content="https://ayoubajaani.github.io/attack-the-attack/feature.png">
+<meta property="og:url" content="https://ayoubajaani.github.io/attack-the-attack/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-play-app" content="app-id=com.dreammakersstudio.brixuno">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["VideoGame", "MobileApplication"],
+  "name": "ATTACK THE ATTACK α",
+  "alternateName": "Attack the Attack Alpha",
+  "description": "Free 1v1 space shooter for Android: best-of-7 spaceship duels, mystery power-ups, ranked play and offline local multiplayer over Bluetooth or Wi-Fi.",
+  "url": "https://ayoubajaani.github.io/attack-the-attack/",
+  "image": "https://ayoubajaani.github.io/attack-the-attack/feature.png",
+  "screenshot": ["https://ayoubajaani.github.io/attack-the-attack/shot1.jpg", "https://ayoubajaani.github.io/attack-the-attack/shot2.jpg", "https://ayoubajaani.github.io/attack-the-attack/shot3.jpg"],
+  "operatingSystem": "Android 7.0+",
+  "applicationCategory": "GameApplication",
+  "genre": ["Action", "Shooter", "Arcade"],
+  "gamePlatform": "Android",
+  "playMode": ["SinglePlayer", "MultiPlayer"],
+  "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2},
+  "inLanguage": ["en", "ar", "fr"],
+  "installUrl": "https://play.google.com/store/apps/details?id=com.dreammakersstudio.brixuno",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "author": {"@type": "Organization", "name": "Dream Makers Studio", "url": "https://ayoubajaani.github.io/"},
+  "publisher": {"@type": "Organization", "name": "Dream Makers Studio"}
+}
+</script>
 <style>
-  body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; line-height: 1.6; color: #1c1c1e; background: #fff; }
-  h1 { font-size: 1.6rem; margin-bottom: 4px; }
-  .updated { color: #666; font-size: 0.9rem; margin-bottom: 24px; }
-  h2 { font-size: 1.1rem; margin-top: 32px; border-bottom: 1px solid #eee; padding-bottom: 6px; }
-  p { white-space: pre-line; }
-  a { color: #0a6cff; }
+  :root { --bg: #050b1c; --panel: #0d1a36; --text: #eaf2ff; --dim: #9fb3d4; --gold: #ffc83d; --cyan: #00e5ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--text);
+         background: radial-gradient(ellipse at top, #12306b 0%, var(--bg) 60%) fixed, var(--bg); line-height: 1.6; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 64px; }
+  header { display: flex; align-items: center; gap: 18px; margin: 16px 0 8px; }
+  header img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 8px 30px rgba(0, 229, 255, .25); }
+  h1 { font-size: clamp(1.6rem, 5vw, 2.6rem); margin: 0; letter-spacing: .02em; }
+  .sub { color: var(--dim); margin: 2px 0 0; }
+  .cta { display: inline-block; margin: 22px 0 8px; padding: 14px 26px; border-radius: 14px; background: var(--gold);
+         color: #1b1200; font-weight: 800; text-decoration: none; font-size: 1.1rem; }
+  .hero { width: 100%; border-radius: 16px; margin: 18px 0; display: block; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .shots img { width: 100%; border-radius: 12px; display: block; }
+  h2 { color: var(--cyan); margin-top: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid rgba(0, 229, 255, .2); border-radius: 14px; padding: 16px 18px; }
+  .card h3 { margin: 0 0 6px; color: var(--gold); font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--dim); }
+  section[lang=ar] { direction: rtl; text-align: right; }
+  footer { margin-top: 56px; color: var(--dim); font-size: .9rem; }
+  footer a, a { color: var(--cyan); }
 </style>
 </head>
 <body>
-<h1>Privacy Policy</h1>
-<p class="updated">Last updated: August 20, 2026</p>
+<main>
+<header>
+  <img src="icon.png" alt="ATTACK THE ATTACK α app icon" width="96" height="96">
+  <div>
+    <h1>ATTACK THE ATTACK α</h1>
+    <p class="sub">1v1 space shooter · offline Bluetooth duels · free on Android</p>
+  </div>
+</header>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.dreammakersstudio.brixuno">▶ Get it on Google Play</a>
+<img class="hero" src="feature.png" alt="ATTACK THE ATTACK α: neon spaceship duel" width="1024" height="500">
 
-<p>This Privacy Policy explains what information BriXuno ("the app") collects, how it is used, and the choices you have. BriXuno is developed by Dream Makers Studio.</p>
+<p>Fast 1v1 space duels where timing beats stats. Fly a neon spaceship, dodge at the last moment, shoot down your
+rival's shots and win the best of 7. Play solo against smart bots, climb the ranked ladder, or challenge a friend
+face to face over Bluetooth or Wi-Fi — no internet needed.</p>
 
-<h2>Account is optional</h2>
-<p>You never need an account to play BriXuno. Every feature — Classic play, Levels, Daily and Weekly Challenges, Crazy Block, and Themes — works immediately without signing up. Signing in with Google is entirely optional, and only adds two things: your best scores are backed up and restored if you reinstall or switch devices, and you can appear on the Ranking screen's global leaderboard.</p>
+<div class="shots">
+  <img src="shot1.jpg" alt="Spaceship battle with power-ups" loading="lazy" width="1920" height="1080">
+  <img src="shot2.jpg" alt="Best of 7 round card in a 1v1 duel" loading="lazy" width="1920" height="1080">
+  <img src="shot3.jpg" alt="Home screen with ships and planets" loading="lazy" width="1920" height="1080">
+</div>
 
-<h2>Information stored only on your device</h2>
-<p>Your gameplay progress is saved locally on your device using standard Android app storage, and never leaves it unless you choose to sign in (see below). This includes: your best score and current score, Levels progress and star ratings, Daily and Weekly Challenge completion and streaks, your selected board theme, and your Settings preferences (sound, haptics, reduced motion). Uninstalling the app, or clearing its data from Android Settings, permanently deletes this information.</p>
+<h2>Features</h2>
+<div class="grid">
+  <div class="card"><h3>Best-of-7 duels</h3><p>First to 4 rounds wins. Perfect dodges, clashing shots, MATCH POINT and FINAL ROUND.</p></div>
+  <div class="card"><h3>Mystery power-ups</h3><p>Triple shot, turbo and bubble shield appear mid-fight. Grab them first.</p></div>
+  <div class="card"><h3>Offline multiplayer</h3><p>Local duel with a friend over Bluetooth or Wi-Fi, no internet and no account.</p></div>
+  <div class="card"><h3>Ships &amp; planets</h3><p>Six ships plus three secret ones, seven planets with wind, fog, lava, meteors and rifts.</p></div>
+  <div class="card"><h3>Ranked &amp; rewards</h3><p>Ranked ladder, daily missions, achievements, a free Alpha Pass and daily chests.</p></div>
+  <div class="card"><h3>Cloud save</h3><p>Optional Google sign-in keeps your progress on any phone.</p></div>
+</div>
 
-<h2>If you sign in with Google (cloud save and leaderboard)</h2>
-<p>Signing in uses Google's own sign-in flow, which shares your name, email address, and profile photo with BriXuno so it can identify your account. This is processed through Firebase (a Google Cloud service), which BriXuno uses as its backend:
+<section id="ar" lang="ar">
+  <h2>بالعربية</h2>
+  <p><b>ATTACK THE ATTACK α</b> لعبة إطلاق نار فضائية 1 ضد 1 مجانية لأندرويد: مبارزات أفضل 7 جولات بين المركبات الفضائية،
+  وقوى غامضة، ووضع مصنّف، ومبارزة محلية مع صديقك عبر البلوتوث أو الواي فاي بدون إنترنت. متوفرة بالعربية.</p>
+</section>
+<section id="fr" lang="fr">
+  <h2>En français</h2>
+  <p><b>ATTACK THE ATTACK α</b> est un jeu de tir spatial 1v1 gratuit pour Android : duels de vaisseaux en 7 manches,
+  bonus mystère, mode classé et duel local avec un ami en Bluetooth ou Wi-Fi, sans internet. Disponible en français.</p>
+</section>
 
-• Cloud save: your best score for Classic and for Crazy Block is stored against your account, so it can be restored on another device.
-• Leaderboard: if you've ever beaten your own best score while signed in, your display name, profile photo, and that score become visible to every other player on the Ranking screen's global leaderboard for that mode.
-
-Your email address is used only to identify your account and is never shown to other players or placed on the leaderboard. You can sign out at any time in Settings — this stops any further syncing but does not delete what was already saved — or permanently delete your account and all synced data with Settings → Account → Delete Account &amp; Data, which also removes your leaderboard entries. Google's own handling of your sign-in is governed by their privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
-
-<h2>Advertising (Google AdMob)</h2>
-<p>BriXuno shows optional ads through Google AdMob: a small banner on the home screen, and an optional rewarded video you can choose to watch for an extra continue after Game Over. Ads are never shown to interrupt active gameplay.
-
-To serve and measure ads, Google AdMob may collect and process information such as your advertising ID, general device information (model, OS version, language), and approximate location derived from IP address, and may use this information to personalize ads unless you choose otherwise. This processing is performed by Google, not directly by Dream Makers Studio, and is governed by Google's own privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. You can review or change your ad personalization choice at any time in Settings → Privacy &amp; Legal → Ad Privacy Preferences, or in your device's own ad settings.</p>
-
-<h2>Local notifications</h2>
-<p>If you allow notifications, BriXuno may schedule a local reminder to play your Daily Challenge and keep your streak alive. This reminder is scheduled entirely on your device — nothing about it is sent to any server, and it stops immediately if you deny or revoke the notification permission.</p>
-
-<h2>What BriXuno does NOT collect</h2>
-<p>BriXuno does not use any analytics SDK or crash-reporting SDK, and does not collect your contacts, precise location (beyond the approximate, ad-related location described above), or any personal data beyond what's described above — and none of that happens unless you specifically choose to sign in. If you never sign in, BriXuno collects nothing about you beyond the ad-related information described in the Advertising section.</p>
-
-<h2>Children's privacy</h2>
-<p>BriXuno is not directed at children under 13 and does not knowingly collect personal information from them. If you believe a child has provided personal information through the app's advertising, please contact us using the details below so we can address it.</p>
-
-<h2>Data security</h2>
-<p>Locally stored data is kept within your device's app-private storage, protected by the operating system's standard app-sandboxing. If you sign in, your synced profile and leaderboard entry are stored in Firebase (Google Cloud) under access rules that only let your own signed-in account write to its own data.</p>
-
-<h2>Your choices</h2>
-<p>• Uninstall the app, or clear its data in Android Settings, to remove all locally stored progress.
-• Sign out at any time in Settings → Account to stop syncing — this does not delete data already saved.
-• Permanently delete your account, synced best scores, and leaderboard entries at any time in Settings → Account → Delete Account &amp; Data.
-• Change your ad personalization choice any time in Settings → Privacy &amp; Legal → Ad Privacy Preferences.
-• Deny or revoke the notification permission at any time in Android Settings to stop the daily reminder.
-• Opt out of interest-based advertising at the device level via your Android "Ads" settings.</p>
-
-<h2>Changes to this policy</h2>
-<p>If BriXuno's data practices change, this policy will be updated and the "Last updated" date above will change accordingly. Continuing to use the app after an update means you accept the revised policy.</p>
-
-<h2>Contact us</h2>
-<p>Questions about this Privacy Policy or your data can be sent to <a href="mailto:brixuno.support@gmail.com">brixuno.support@gmail.com</a>.</p>
-
+<footer>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="delete-account.html">Delete your account</a> ·
+     <a href="mailto:brixuno.support@gmail.com">Contact</a></p>
+  <p>© 2026 <a href="https://ayoubajaani.github.io/">Dream Makers Studio</a></p>
+</footer>
+</main>
 </body>
 </html>
